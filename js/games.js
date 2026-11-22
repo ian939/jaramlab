@@ -21,6 +21,7 @@ window.JARAM_SHELVES = [
       { name: "한글용사 낱말퀴즈", line: "낱말을 맞히며 한글 용사 되기", cover: "hangul-hero-quiz", url: "https://ian939.github.io/hangul-hero-quiz/" },
       { name: "냠냠쩝쩝", line: "냠냠이·뇸뇸이·쩝쩝이 키우며 놀기", cover: "wordgame", url: "https://ian939.github.io/wordgame/" },
       { name: "모리의 책숲", line: "책 읽고 퀴즈 풀어 숲 키우기", cover: "mori-reading-pad", url: "https://ian939.github.io/mori-reading-pad/" },
+      { name: "글 먹는 냠냠이", line: "짧은 글 읽고 냠냠이 키우기", cover: "nyam-reading", url: "https://ian939.github.io/nyam-reading/" },
       { name: "별빛 숲의 비밀", line: "읽으면서 떠나는 별빛 모험", cover: "", url: "" }
     ]
   },
